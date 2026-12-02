@@ -5,6 +5,7 @@ function login(req, res) {
   if (password == "admin123") {
     const token = jwt.sign({ username }, "secret");
     console.log("Login ok for", username, password);
+    
     res.json({ token: token });
   }
   
