@@ -7,6 +7,7 @@ function login(req, res) {
     console.log("Login ok for", username, password);
     res.json({ token: token });
   }
+  
 }
 
 module.exports = login;
